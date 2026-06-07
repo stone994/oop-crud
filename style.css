@@ -1,0 +1,27 @@
+.header-text {
+    width: 90%;
+}
+
+.navbar ul li {
+    display: block;
+}
+
+.navbar {
+    position: absolute;
+    height: 100vh;
+    width: 200px;
+    background: #8DCD37;
+    top: 0;
+    right: -200px;
+    z-index: 2;
+    text-align: left;
+    transition: 1s;
+}
+
+.nav .fa {
+    display: block;
+    color: #fff;
+    margin: 10px;
+    font-size: 23px;
+    cursor: pointer;
+}
